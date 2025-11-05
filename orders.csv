@@ -1,0 +1,1001 @@
+order_id,order_date,amount,product_category
+1,09-09-2024,39.99,Wall-Mounted Wine Rack
+2,09-09-2024,3.49,Organic Tomato Ketchup
+3,06-03-2024,4.19,Pumpkin Pancake Mix
+4,9/18/2024,99.99,Mini Projector for Smartphones
+5,09-02-2024,39.99,Cotton Quilted Throw Blanket
+6,3/31/2025,2.99,Asian Stir-Fry Vegetables
+7,05-08-2025,5.99,Mini Meatballs
+8,06-03-2024,3.29,Honey Lemon Tea
+9,07-10-2024,59.99,Pet Activity Tracker
+10,02-05-2025,3.29,Almond Butter Cups
+11,10/22/2024,49.99,Siphon Coffee Maker
+12,9/26/2024,3.99,Black Bean Spaghetti
+13,7/14/2024,18.99,Adjustable Kneeling Pad
+14,05-08-2025,39.99,Non-Stick Grill Pan
+15,8/16/2024,2.99,Mini Pretzels
+16,8/31/2024,3.99,Thai Red Curry Paste
+17,4/21/2025,4.29,Carrot Ginger Soup
+18,02-11-2025,3.99,Kettle Chip Variety Pack
+19,5/13/2025,39.99,Personal Blender
+20,7/25/2024,4.29,Blackberry Jam
+21,6/14/2024,4.99,Pumpkin Ice Cream
+22,3/26/2025,199.99,Smart Air Purifier
+23,9/21/2024,22.99,Recipe Book Stand
+24,8/30/2024,2.79,Whole Wheat Pita Bread
+25,1/17/2025,79.99,Baby Monitor
+26,6/24/2024,19.99,Natural Soy Candles
+27,12/13/2024,5.99,Hummus Variety Pack
+28,6/25/2024,2.99,Organic Spinach
+29,10-09-2024,5.49,Honey
+30,12/19/2024,3.5,Mediterranean Flatbread
+31,5/13/2025,10.99,Silicone Ice Cube Tray
+32,1/26/2025,1.99,Spicy Thai Noodles
+33,7/15/2024,3.99,Cranberry Pecan Granola
+34,3/17/2025,29.99,Children's Backpack
+35,02-09-2025,49.99,Foldable Picnic Table
+36,02-05-2025,89.99,Deep Tissue Massage Gun
+37,11/19/2024,19.99,Watercolor Paint Set
+38,06-10-2024,34.99,Bamboo Memory Foam Pillow
+39,05-11-2025,7.99,Classic Beef Chili
+40,10-03-2024,49.99,Heated Throw Blanket
+41,9/21/2024,3.99,Maple Pecan Oatmeal Cookies
+42,3/22/2025,3.79,Hibiscus Tea Bags
+43,04-03-2025,39.99,USB-C Hub
+44,02-04-2025,15.99,Memory Card
+45,01-06-2025,69.99,Portable Folding Picnic Table
+46,06-08-2024,3.99,Vegan Caesar Dressing
+47,11-04-2024,6.49,Spicy Tuna Rolls
+48,11/23/2024,15.99,Weighted Jump Rope
+49,07-04-2024,14.99,Sketchbook
+50,10/21/2024,69.99,Portable Folding Picnic Table
+51,8/30/2024,29.99,Compact Hair Dryer
+52,5/25/2025,2.49,Sea Salt Caramel Brownie
+53,07-07-2024,39.99,Gardening Kneeler and Seat
+54,02-09-2025,4.99,Vanilla Ice Cream
+55,8/17/2024,15.99,Sunglasses Case
+56,7/19/2024,29.99,Infrared Thermometer Gun
+57,12/16/2024,39.99,Portable Camping Shower
+58,12/30/2024,6.99,Coconut Milk Ice Cream
+59,4/16/2025,49.99,Canvas High-Top Sneakers
+60,1/19/2025,5.49,Banana Peanut Butter Smoothie
+61,3/21/2025,8.49,Honey Garlic Shrimp
+62,9/15/2024,24.99,Mini Waffle Maker
+63,6/28/2024,19.99,Essential Oil Roller Bottles
+64,03-05-2025,34.99,Interactive Robot Toy
+65,4/26/2025,79.99,Golf Putting Green
+66,03-08-2025,29.99,Toy Building Set
+67,09-11-2024,3.49,Garlic Breadsticks
+68,6/20/2024,4.99,Lemon Sorbet
+69,12/18/2024,19.99,Self-Stirring Mug
+70,12/18/2024,29.99,Portable Phone Charger
+71,4/14/2025,3.99,Kettle Chip Variety Pack
+72,2/23/2025,12.99,Magnetic Curtain Tiebacks
+73,02-07-2025,99.99,Mini Projector for Smartphones
+74,11/17/2024,22.99,Plant Growing Kit
+75,10-08-2024,39.99,Stainless Steel Water Pitcher
+76,8/29/2024,4.29,Curried Lentil Salad
+77,2/13/2025,4.49,Greek Yogurt Parfait
+78,12-11-2024,39.99,Casual Sneakers
+79,1/21/2025,109.99,Wireless Security Camera
+80,04-02-2025,59.99,Foot Spa Bath Massager
+81,05-09-2025,39.99,Portable Solar Path Lights
+82,02-09-2025,5.49,Banana Peanut Butter Smoothie
+83,01-11-2025,39.99,Faux Fur Throw Blanket
+84,11-05-2024,4.19,Surimi Crab Sticks
+85,2/24/2025,129.99,Portable SSD
+86,5/20/2025,4.99,Blueberry Chia Jam
+87,05-12-2025,2.99,Ready-to-Eat Chili
+88,6/22/2024,4.79,Caraway Rye Bread
+89,2/22/2025,39.99,Fleece Hoodie
+90,3/16/2025,19.99,Wall Art Stickers
+91,6/18/2024,5.49,Herbed Mushroom Risotto
+92,4/26/2025,4.29,Nutty Trail Mix
+93,6/19/2024,3.59,Coconut Chips
+94,10-10-2024,29.99,Ethical Wool Scarf
+95,4/13/2025,4.99,Berry Smoothie Mix
+96,11/25/2024,4.99,Vegetarian Stuffed Peppers
+97,8/25/2024,2.49,Herbed Couscous
+98,7/29/2024,1.99,Savory Oatmeal Cups
+99,02-04-2025,6.29,Grilled Veggie Burgers
+100,12-10-2024,3.79,Hibiscus Tea Bags
+101,01-08-2025,24.99,Pocket Blanket
+102,02-06-2025,12.99,Compact Umbrella
+103,07-01-2024,22.99,Garden Tool Belt
+104,10-07-2024,49.99,Self-Massaging Pillow
+105,02-02-2025,79.99,Weighted Blanket
+106,11-11-2024,25.99,Glass Water Bottle
+107,7/15/2024,79.99,Suede Ankle Booties
+108,05-11-2025,5.99,Cauliflower Pizza Crust
+109,10-11-2024,4.49,Savory Snack Mix
+110,9/13/2024,79.99,Golf Putting Green
+111,04-12-2025,22.99,Insulated Sport Tumbler
+112,11/22/2024,10.99,Silicone Baking Cups
+113,03-06-2025,3.99,Creamy Garlic Dressing
+114,12/21/2024,4.49,Kale & Quinoa Salad Mix
+115,4/23/2025,24.99,Fitness Balance Ball
+116,8/19/2024,14.99,Phone Case
+117,03-02-2025,99.99,Fitness Smartwatch
+118,08-09-2024,34.99,Cold Brew Coffee Maker
+119,3/13/2025,39.99,LED Makeup Mirror
+120,6/29/2024,19.99,Multi-Function Meat Tenderizer
+121,11/16/2024,4.99,Cinnamon Ice Cream
+122,09-06-2024,29.99,Travel Beach Blanket
+123,10/21/2024,19.99,Portable Air Pump
+124,06-06-2024,4.49,Maple Pecan Granola
+125,1/23/2025,10.99,Silicone Baking Cups
+126,06-09-2024,29.99,Plaid Flannel Shirt
+127,10-04-2024,1.99,Ground Cinnamon
+128,05-07-2025,14.99,USB Desk Fan
+129,2/16/2025,14.99,Bicycle Repair Kit
+130,05-04-2025,2.49,Feta Cheese Crumbles
+131,3/19/2025,29.99,Wooden Toy Train Set
+132,07-04-2024,1.99,Lentil Soup (canned)
+133,05-05-2025,169.99,Mini Projector
+134,01-03-2025,39.99,Electric Fondue Pot
+135,08-08-2024,4.99,Blueberry Chia Jam
+136,02-04-2025,49.99,Camera Tripod
+137,10/27/2024,14.99,Adjustable Kitchen Broom Stand
+138,8/16/2024,4.99,Pasta Primavera
+139,6/23/2024,39.99,Garden Kneeler and Seat
+140,4/26/2025,22.99,Foam Building Blocks for Kids
+141,7/16/2024,39.99,Gardening Kneeler and Seat
+142,2/14/2025,299.99,Portable Air Conditioner
+143,03-03-2025,19.99,Watercolor Set
+144,5/14/2025,29.99,Compressible Packing Cubes
+145,12-08-2024,39.99,Faux Fur Throw Blanket
+146,5/27/2025,39.99,Lightweight Travel Backpack
+147,11-08-2024,29.99,Pet First Aid Kit
+148,1/26/2025,8.49,Honey Garlic Chicken
+149,06-09-2024,14.99,Safety Goggles
+150,3/18/2025,24.99,Woven Storage Baskets
+151,7/27/2024,3.99,Honey Almond Granola Bars
+152,5/13/2025,29.99,Children's Backpack
+153,2/19/2025,2.99,Aged White Cheddar Popcorn
+154,12/13/2024,3.99,Oven-Baked Sweet Potato Fries
+155,4/23/2025,1.99,Spicy Beef Taco Mix
+156,09-09-2024,4.99,Smoky BBQ Jackfruit
+157,3/24/2025,39.99,High-Pressure Handheld Shower Head
+158,7/15/2024,1.99,Spicy Thai Noodles
+159,1/30/2025,1.39,Almond Joy Munch Bars
+160,9/29/2024,2.99,Organic Italian Seasoning
+161,06-09-2024,4.49,Spicy Avocado Salsa
+162,05-04-2025,3.99,Dark Chocolate Covered Raisins
+163,01-05-2025,2.29,Coconut Rice
+164,9/26/2024,2.29,Rice Pudding
+165,12/31/2024,3.99,Cranberry Pecan Granola
+166,9/20/2024,19.99,LED Flashlight
+167,2/24/2025,45.99,Casual Long Cardigan
+168,4/29/2025,3.99,Mango Chilli Sauce
+169,6/19/2024,29.99,Pet First Aid Kit
+170,1/26/2025,2.29,Pineapple Chunks (canned)
+171,12/18/2024,3.99,Pumpkin Spice Muffins
+172,04-06-2025,2.49,Cranberry Orange Juice
+173,11-10-2024,59.99,Window Blinds
+174,03-05-2025,69.99,Compact Pop-Up Tent
+175,4/16/2025,2.99,Smoked Paprika
+176,6/22/2024,24.99,Magnetic Puzzle Board
+177,10-12-2024,9.99,Microfiber Cleaning Cloths
+178,2/20/2025,1.89,Organic Apples
+179,09-02-2024,4.29,Organic Cereal Bars
+180,11-11-2024,6.49,Mediterranean Chickpea Bowl
+181,4/17/2025,12.99,Whole Chicken
+182,06-10-2024,29.99,LED Strip Lights Kit
+183,3/28/2025,34.99,Reversible Swimming Pool Lounger
+184,7/30/2024,9.99,Collapsible Camping Cup
+185,6/14/2024,99.99,Voice-Controlled Speaker
+186,08-07-2024,29.99,Stainless Steel Cutlery Set
+187,2/24/2025,14.99,Travel Luggage Scale
+188,6/20/2024,3.29,Mayonnaise
+189,12-07-2024,3.99,Organic Brown Rice Cakes
+190,3/28/2025,39.99,Dog Training Collar
+191,10/19/2024,3.99,Black Bean Spaghetti
+192,5/18/2025,12.99,Wireless Earbuds Case
+193,11-05-2024,3.99,Creamy Garlic Dressing
+194,10-07-2024,1.89,Organic Apples
+195,08-01-2024,14.99,Pet Hair Removal Brush
+196,11-07-2024,25.99,Travel Makeup Organizer
+197,11-05-2024,4.99,Feta Cheese
+198,9/29/2024,14.99,Travel Luggage Scale
+199,7/15/2024,24.99,Magnetic Spice Jars
+200,10/27/2024,12.99,Multi-Function Smartphone Holder
+201,4/21/2025,3.49,Honey Glazed Carrots
+202,11-02-2024,39.99,Portable Camping Shower
+203,10/19/2024,89.99,Professional Chef Knife
+204,12/23/2024,5.99,Mediterranean Chickpea Salad
+205,03-07-2025,12.99,Frozen Salmon Filets
+206,9/28/2024,79.99,Tabletop Fire Pit
+207,06-09-2024,29.99,Leather Notebook Cover
+208,7/19/2024,3.29,Honey Roasted Chickpeas
+209,10-10-2024,3.99,Almond Coconut Granola
+210,03-05-2025,22.99,Over-the-Door Shoe Organizer
+211,12/15/2024,5.99,Pet Training Clicker
+212,11/30/2024,12.99,Car Trash Can
+213,4/14/2025,0.75,Fresh Lemons
+214,12/27/2024,19.99,Inflatable Party Cooler
+215,12-11-2024,69.99,Trainers with Mesh Inserts
+216,10/17/2024,19.99,Smart WiFi Plug
+217,01-05-2025,24.99,Scented Candle Set
+218,01-09-2025,59.99,Stylish Wireless Earbuds
+219,4/25/2025,39.99,Fleece Hoodie
+220,01-10-2025,8.99,Chicken Fajita Kit
+221,05-04-2025,3.29,Honey Mustard Dip
+222,7/17/2024,15.99,Set of Gardening Gloves with Claws
+223,6/17/2024,109.99,Memory Foam Mattress Topper
+224,3/16/2025,2.99,Tortilla Chips
+225,10/29/2024,12.99,Whole Chicken
+226,12-03-2024,3.59,Garlic Butter Sauce
+227,5/14/2025,4.79,Spicy Kimchi
+228,2/27/2025,5.49,Puff Pastry
+229,4/30/2025,6.49,Spinach and Ricotta Ravioli
+230,8/30/2024,6.49,Basil Pesto Pasta
+231,3/19/2025,12.99,Magnet Travel Fridge Magnets
+232,10/19/2024,14.99,Electric Toothbrush Holder
+233,8/18/2024,29.99,Kids' Science Experiment Kit
+234,8/16/2024,19.99,Premium Flashlight
+235,4/18/2025,44.99,Sun Protection Clothing
+236,3/19/2025,4.99,Spinach Pizza Rolls
+237,5/24/2025,3.49,Garlic Breadsticks
+238,4/20/2025,149.99,Outdoor Portable Fire Pit
+239,11/17/2024,4.19,Cinnamon Raisin Bagels
+240,12-10-2024,2.79,Falafel Mix
+241,02-12-2025,14.99,Bamboo Utensil Set
+242,1/14/2025,59.99,Indoor Grill
+243,08-10-2024,39.99,Dog Car Seat Cover
+244,5/31/2025,3.99,Thai Coconut Curry Sauce
+245,04-05-2025,39.99,Electric Fondue Pot
+246,10/15/2024,3.49,Tomato Basil Soup
+247,6/27/2024,3.69,Cranberry Juice
+248,9/14/2024,79.99,Sous Vide Cooker
+249,08-03-2024,3.49,Chewy Granola Bars
+250,7/16/2024,4.99,Frozen Berry Blend
+251,1/15/2025,29.99,Smart LED Light Strip
+252,11/13/2024,3.99,Vegan Chickpea Salad
+253,10-03-2024,34.99,Bamboo Cutting Board Set
+254,8/22/2024,6.49,Cacao Nibs
+255,2/22/2025,24.99,Gardening Gloves with Claws
+256,10/17/2024,3.99,Natural Fruit Snacks
+257,7/22/2024,1.89,Pasta (Linguine)
+258,10-09-2024,1.5,Cranberry Lime Sparkling Water
+259,03-06-2025,4.99,Coconut Almond Granola
+260,02-01-2025,24.99,Mini Waffle Maker
+261,2/21/2025,1.29,Organic Black Beans
+262,11/24/2024,59.99,Smart Scale
+263,1/17/2025,1.29,Chickpeas
+264,06-06-2024,39.99,DIY Organic Gardening Kit
+265,12/24/2024,4.49,Greek Yogurt Parfait
+266,8/23/2024,45,Gardening Tools Set
+267,01-02-2025,3.79,Dried Apricots
+268,7/19/2024,49.99,Portable Bluetooth Speaker
+269,12/24/2024,19.99,Reusable Silicone Food Storage Bags
+270,4/18/2025,35.99,Educational STEM Kit
+271,8/26/2024,39.99,Gardening Kneeler and Seat
+272,1/19/2025,14.99,Fitness Activity Journal
+273,05-09-2025,14.99,Eco-Friendly Beeswax Wraps
+274,05-12-2025,59.99,Electric Griddle with Removable Plates
+275,07-09-2024,15.99,Indestructible Dog Toy
+276,12/22/2024,59.99,Electric Hot Water Dispenser
+277,1/28/2025,12.99,High-Quality Yoga Block
+278,07-08-2024,24.99,Portable Electric Fan
+279,2/22/2025,4.99,Blueberry Chia Jam
+280,12-11-2024,99.99,Fitbit Activity Tracker
+281,12-03-2024,6.49,Cacao Nibs
+282,2/17/2025,1.89,Sweetened Condensed Milk
+283,6/19/2024,24.99,Travel Jewelry Case
+284,1/26/2025,4.49,Honey Sesame Cashews
+285,05-09-2025,25.99,Travel Makeup Organizer
+286,7/18/2024,29.99,Kids' Art Supplies Kit
+287,5/21/2025,3.29,Almond Milk
+288,12/27/2024,34.99,Handheld Garment Steamer
+289,3/17/2025,6.49,Almond Butter
+290,10/15/2024,299.99,Compact Dishwasher
+291,12/21/2024,4.49,Classic Vanilla Fudge
+292,9/26/2024,29.99,Travel Beach Blanket
+293,9/13/2024,149.99,Portable Leaf Blower
+294,04-05-2025,29.99,Slingback Sandals
+295,6/14/2024,49.99,Electric Rice Cooker with Steamer
+296,5/19/2025,79.99,Baby Monitor
+297,9/27/2024,2.79,Classic BBQ Sauce
+298,12-09-2024,29.99,Comfy Slippers
+299,11/24/2024,3.79,Homemade Salsa
+300,12/27/2024,4.29,Classic Pesto Sauce
+301,9/21/2024,79.99,Home Brewing Starter Kit
+302,04-02-2025,2.49,Peach Halves (canned)
+303,9/30/2024,4.99,Herbal Tea Variety Pack
+304,06-06-2024,8.99,Lemon Zest Olive Oil
+305,1/23/2025,15.99,Luminous Night Light
+306,3/20/2025,22.99,Electric Wax Warmer
+307,10/27/2024,1.99,Coconut Cashew Yogurt
+308,1/22/2025,39.99,Smartphone UV Sanitizer
+309,05-05-2025,49.99,Faux Leather Leggings
+310,4/24/2025,49.99,Blue Denim Jeans
+311,06-03-2024,1.49,Cinnamon Sugar Mix
+312,11-03-2024,4.99,Greek Feta Cheese
+313,1/24/2025,2.29,Rice Pudding
+314,3/19/2025,3.99,Thai Red Curry Paste
+315,1/14/2025,0.99,Ramen Noodles
+316,3/25/2025,29.99,Plaid Flannel Shirt
+317,1/18/2025,4.59,Trail Mix (Deluxe)
+318,12/15/2024,3.59,Sriracha Honey Glaze
+319,09-11-2024,49.99,Outdoor Sports Backpack
+320,5/29/2025,3.99,Red Lentil Pasta
+321,2/24/2025,3.79,Wild Rice Pilaf
+322,2/14/2025,5.99,Baked Falafel Balls
+323,10-04-2024,12.99,Bamboo Charcoal Air Purifier Bags
+324,12/27/2024,99.99,Tailored Blazer
+325,2/25/2025,3.49,Vegetable Lentil Soup
+326,10-06-2024,29.99,Cotton Tote Bag Set
+327,10-02-2024,2.99,Cinnamon Roll Protein Bar
+328,08-07-2024,4.89,Almond Flour Bread Mix
+329,4/26/2025,34.99,Wine Decanter
+330,04-12-2025,3.49,Classic Caesar Dressing
+331,01-09-2025,19.99,Nature Explorer Lens Kit
+332,3/14/2025,1.99,Coconut Cashew Yogurt
+333,4/21/2025,14.99,Scent Diffuser Oil
+334,5/14/2025,29.99,Basketball
+335,2/24/2025,14.99,Cotton Basic Tank
+336,06-05-2024,22.99,Travel Pillow
+337,06-09-2024,39.99,Portable Solar Path Lights
+338,11-05-2024,5.49,Smoked Gouda Cheese
+339,12/16/2024,6.99,Oven-Baked Chicken Tenders
+340,8/20/2024,29.99,Smart LED Light Strip
+341,06-03-2024,2.79,Sriracha Chili Sauce
+342,12/16/2024,3.79,Gluten-Free Biscuits
+343,09-04-2024,3.49,Poppy Seed Dressing
+344,07-08-2024,1.89,Lasagna Noodles
+345,3/20/2025,24.99,Bluetooth Shower Speaker
+346,12-05-2024,6.99,Gingerbread House Kit
+347,04-12-2025,3.99,Energy Bites
+348,04-03-2025,10.99,Brazil Nuts
+349,12-08-2024,1.69,Chili Beans (canned)
+350,10-03-2024,3.49,Pumpkin Spice Pancake Mix
+351,8/21/2024,59.99,Portable Hammock Swing
+352,05-03-2025,6.49,Almond Butter
+353,05-06-2025,4.49,Mango Chia Pudding
+354,10/20/2024,29.99,Kids' Science Experiment Kit
+355,5/26/2025,15.99,Set of Gardening Gloves with Claws
+356,11-08-2024,4.49,Frozen Chicken Nuggets
+357,3/28/2025,29.99,Halloween Decoration Set
+358,10/29/2024,29.99,Non-Stick Baking Sheets
+359,06-06-2024,9.99,Baby Safety Corner Guards
+360,10-06-2024,22.99,Travel Pillow
+361,4/18/2025,39.99,Pet Carrier Backpack
+362,4/27/2025,3.79,Hibiscus Tea Bags
+363,07-06-2024,18.99,Pet Water Bottle
+364,11/25/2024,4.99,Sliced Strawberries
+365,06-07-2024,22.99,Gardening Tool Belt
+366,3/16/2025,299.99,Wireless Security System
+367,03-11-2025,3.49,Pumpkin Spice Pancake Mix
+368,07-05-2024,24.99,Adjustable Dog Harness
+369,01-12-2025,3.79,Pumpkin Spice Creamer
+370,7/30/2024,18.99,Plant-Based Meal Prep Containers
+371,05-08-2025,5.49,Smoked Gouda Cheese
+372,4/13/2025,15.99,Fitness Jump Rope with LCD Counter
+373,11/17/2024,4.29,Curried Lentil Salad
+374,11-02-2024,2.89,Maple Bacon Potato Chips
+375,8/15/2024,2.79,Ginger Snaps
+376,4/17/2025,24.99,Kids' Gardening Kit
+377,8/30/2024,59.99,Satin Slip Dress
+378,4/13/2025,2.99,Tortilla Chips
+379,03-09-2025,1.99,Black Olives
+380,4/24/2025,89.99,Vacuum Sealer Machine
+381,02-11-2025,4.49,Peanut Butter Banana Smoothie Mix
+382,7/17/2024,3.99,Organic Brown Rice Cakes
+383,12/24/2024,1.29,Organic Black Beans
+384,02-04-2025,19.99,Kids' Dinosaur-Themed Lunchbox
+385,06-06-2024,29.99,Compost Bin
+386,9/15/2024,34.99,Interactive Robot Toy
+387,04-04-2025,4.49,Organic Coconut Yogurt
+388,05-04-2025,1.99,Cajun Seasoning
+389,8/15/2024,69.99,Automatic Pet Feeder
+390,12-09-2024,34.99,Essential Oil Diffuser
+391,5/20/2025,8.99,Veggie Lovers Pizza
+392,10/30/2024,49.99,Maxi Wrap Dress
+393,11/29/2024,39.99,Outdoor Folding Table
+394,05-01-2025,3.99,Creamy Garlic Mashed Potatoes
+395,5/15/2025,7.49,Quinoa & Black Bean Salad
+396,7/26/2024,2.79,Pumpkin Seeds
+397,12-06-2024,3.79,Habanero Hot Sauce
+398,1/24/2025,9.99,Pet Grooming Gloves
+399,8/17/2024,2.99,Fruit and Nut Energy Bites
+400,04-05-2025,4.19,Chia Seed Pudding Mix
+401,1/23/2025,29.99,Customizable Name Puzzle
+402,6/27/2024,19.99,Measuring Cups Set
+403,06-08-2024,4.49,Mango Chia Pudding
+404,3/17/2025,39.99,High-Pressure Handheld Shower Head
+405,1/22/2025,5.49,Cheesy Cauliflower Bake
+406,11-11-2024,19.99,Car Windshield Sun Shade
+407,01-05-2025,2.49,Chocolate Chip Cliff Bars
+408,2/14/2025,8.99,Lemon Zest Olive Oil
+409,09-04-2024,34.99,Compact Shoe Rack
+410,04-08-2025,299.99,Arcade Game Machine
+411,07-03-2024,89.99,Reversible Comforter Set
+412,7/22/2024,15.99,Green Tea Matcha Powder
+413,3/30/2025,24.99,Wi-Fi Enabled Smart Light Switch
+414,2/15/2025,2.29,Cheddar Cheese Crackers
+415,1/17/2025,2.99,Herb Seasoned Rice
+416,3/30/2025,39.99,Cordless Electric Screwdriver
+417,03-07-2025,29.99,Fitness Tracker Band
+418,07-09-2024,34.99,High-Waisted Skirt
+419,05-04-2025,3.49,Spicy Salsa Verde
+420,07-08-2024,24.99,Foam Muscle Roller
+421,4/20/2025,49.99,Electric Rice Cooker with Steamer
+422,09-10-2024,2.99,Organic Italian Seasoning
+423,04-02-2025,15.99,Sports Bottle
+424,04-03-2025,3.49,Brussels Sprouts
+425,8/19/2024,4.49,Peach & Mango Salsa
+426,1/29/2025,39.99,Multifunctional Baby Bottle Warmer
+427,1/20/2025,9.99,Pasta Portion Control Measure
+428,3/22/2025,89.99,Instant Pot
+429,1/21/2025,69.99,Portable Hammock with Stand
+430,8/16/2024,5.49,Chocolate Chip Cookie Dough
+431,10/16/2024,39.99,Solar Power Bank
+432,2/22/2025,19.99,3D Night Light
+433,12/22/2024,5.99,Safety Pin Dispenser
+434,05-02-2025,44.99,Sun Protection Clothing
+435,11-11-2024,14.99,Eco-Friendly Beeswax Wraps
+436,9/20/2024,2.29,Rice Pudding
+437,09-03-2024,49.99,V-Neck Sweater
+438,3/19/2025,14.99,Safety Goggles
+439,3/21/2025,34.99,Outdoor Mosquito Repellent Lantern
+440,1/13/2025,9.99,Pet Hair Remover
+441,3/21/2025,1.29,Organic Cucumber
+442,12/26/2024,8.99,Garlic Butter Shrimp
+443,04-01-2025,3.29,Roasted Garlic Butter
+444,11-04-2024,299.99,Compact Dishwasher
+445,05-07-2025,34.99,Personal Blender with Travel Lid
+446,10/25/2024,59.99,Smart Scale
+447,04-01-2025,2.49,Peach Slices (canned)
+448,02-02-2025,49.99,Camping Chair with Cooler
+449,10-02-2024,5.99,Italian Sausage Links
+450,12-02-2024,4.79,Balsamic Glaze
+451,9/25/2024,69.99,Portable Folding Picnic Table
+452,12/31/2024,15.99,Fitness Jump Rope with LCD Counter
+453,8/25/2024,109.99,Adjustable Pet Grooming Table
+454,3/16/2025,1.29,Vanilla Pudding Mix
+455,05-11-2025,3.49,Black Bean Soup
+456,5/25/2025,2.49,Chocolate Chip Cliff Bars
+457,8/17/2024,4.49,Peanut Butter Banana Smoothie Mix
+458,10/31/2024,44.99,Coffee Making Kit
+459,09-04-2024,4.99,Classic Caesar Salad Kit
+460,1/26/2025,24.99,Vanilla Protein Powder
+461,5/16/2025,2.89,Maple Bacon Potato Chips
+462,12-07-2024,2.39,Jasmine Rice
+463,8/17/2024,22.99,Throw Pillow Covers
+464,8/24/2024,3.29,Roasted Red Pepper Dip
+465,2/16/2025,39,Pasta Maker
+466,9/21/2024,4.99,Greek Feta Cheese
+467,6/30/2024,44.99,Wrap Front Midi Skirt
+468,3/30/2025,5.99,Thai Basil Fried Rice
+469,09-10-2024,3.59,Garlic Butter Sauce
+470,1/22/2025,4.29,Organic Green Tea
+471,9/22/2024,8.49,Beef Taco Skillet
+472,5/29/2025,1.89,Canned Coconut Milk
+473,08-07-2024,3.99,Buttermilk Pancakes
+474,08-10-2024,4.99,Pesto Pasta Salad
+475,05-03-2025,24.99,Fitness Balance Ball
+476,8/23/2024,3.49,Peanut Butter Cookies
+477,4/20/2025,5.29,Blackberry Compote
+478,11/18/2024,39.99,Cocktail Shaker and Mixing Glass Set
+479,7/17/2024,12.99,Children's Educational Workbook
+480,4/25/2025,4.89,Mango Chunks
+481,10-12-2024,39.99,Wall-Mounted Spice Rack
+482,4/28/2025,199,Video Camera
+483,02-12-2025,2.49,Baked Potato Chips
+484,11/18/2024,39.99,Golf Polo Shirt
+485,7/28/2024,4.99,Lemon Sorbet
+486,8/23/2024,3.49,Brussels Sprouts
+487,11-07-2024,12.99,Car Trash Can
+488,12/20/2024,15.99,Travel Eye Mask with Ear Plugs
+489,5/21/2025,7.99,Classic Beef Chili
+490,9/20/2024,34.99,Set of Decorative Storage Bins
+491,03-02-2025,4.99,Spinach and Feta Wraps
+492,02-08-2025,39.99,Gardening Kneeler and Seat
+493,02-06-2025,5.49,Teriyaki Beef Jerky
+494,1/30/2025,39.99,Wireless Game Controller
+495,01-03-2025,4.99,Greek Feta Cheese
+496,12/31/2024,29.99,Crafting Kit
+497,5/30/2025,49.99,Cordless Water Flosser
+498,07-08-2024,3.29,Oats
+499,1/15/2025,79.99,Hiking Boots
+500,12/22/2024,2.49,Whole Wheat Bread
+501,1/18/2025,3.79,Sweet Potato Noodles
+502,11/22/2024,14.99,Winter Knit Beanie
+503,02-03-2025,35.99,Educational STEM Kit
+504,11-05-2024,39.99,Portable Campfire
+505,5/14/2025,4.99,Brownie Bites
+506,8/29/2024,39.99,Thermostatic Shower Valve Kit
+507,07-08-2024,19.99,Training Soccer Ball
+508,7/27/2024,29.99,Wooden Toy Train Set
+509,3/28/2025,19.99,Ultra-Thin Laptop Sleeve
+510,7/29/2024,5.99,Mediterranean Chickpea Salad
+511,3/30/2025,12.99,Yoga Mat Carrier
+512,11/27/2024,39.99,Golf Polo Shirt
+513,3/15/2025,22,Bamboo Cutting Board
+514,2/23/2025,39.99,Garden Tool Set with Carrying Bag
+515,12-08-2024,9.99,Pasta Portion Control Measure
+516,6/15/2024,3.49,Mango Salsa
+517,04-09-2025,9.99,Plant Pot Drip Trays
+518,07-02-2024,1.99,Roasted Sweet Corn
+519,10-03-2024,4.49,Honey Sesame Cashews
+520,8/17/2024,19.99,Indoor Plants
+521,1/26/2025,34.99,Handmade Soap Making Kit
+522,6/19/2024,39.99,Smart Water Bottle with Hydration Reminder
+523,9/28/2024,49.99,Compact Folding Table
+524,05-11-2025,4.49,Quinoa
+525,10/14/2024,5.49,Mediterranean Couscous Salad
+526,09-09-2024,39.99,Garden Kneeler and Seat
+527,10-03-2024,8.49,Honey Garlic Shrimp
+528,4/16/2025,6.49,Vegetable Korma
+529,01-08-2025,18.99,Pet Reflective Vest
+530,6/24/2024,2.49,Chicken Broth
+531,11-08-2024,5.99,Mixed Berry Smoothie Pack
+532,2/28/2025,19.99,Wireless Charging Pad
+533,02-06-2025,4.99,Granola Clusters
+534,9/26/2024,8.99,Teriyaki Chicken Skewers
+535,3/14/2025,4.99,Truffle Parmesan Fries
+536,03-06-2025,19.99,Fall-Themed Table Runner
+537,3/15/2025,1.99,Garlic Herb Seasoning
+538,03-06-2025,29.99,Chopping Board
+539,11/27/2024,59.99,Pet Activity Tracker
+540,02-12-2025,29.99,Foldable Yoga Mat
+541,10/17/2024,8.49,Honey Garlic Chicken
+542,1/15/2025,44.99,Wrap Front Midi Skirt
+543,5/20/2025,7.99,Almond Flour Pizza Crust
+544,11/19/2024,39.99,Waffle Maker
+545,6/15/2024,9.99,Smartphone Hand Grip
+546,8/24/2024,34.99,High-Waisted Skirt
+547,06-10-2024,8.49,Italian Meatballs
+548,10-12-2024,8.99,Honey Sesame Chicken
+549,10/29/2024,2.59,Honey Garlic Sauce
+550,3/22/2025,79.99,Golf Putting Green
+551,12/31/2024,79.99,Compact Portable Grill
+552,4/20/2025,3.49,Pepper Jack Cheese Slices
+553,5/27/2025,11.99,Elderberry Syrup
+554,10/24/2024,4.99,Kale Salad Kit
+555,09-12-2024,4.29,Vegan Chocolate Cake Mix
+556,7/19/2024,3.99,Herb Garlic Butter
+557,5/26/2025,3.49,Poppy Seed Dressing
+558,03-12-2025,79.99,Suede Ankle Booties
+559,12-05-2024,249.99,Adjustable Dumbbells
+560,09-01-2024,49.99,Classic Slim Fit Shirt
+561,12-05-2024,99.99,Tattoo Kit
+562,10/21/2024,3.99,Spicy Thai Coconut Soup
+563,3/25/2025,2.49,Fire Roasted Salsa
+564,10-02-2024,2.99,Dark Chocolate Bars
+565,11-11-2024,1.29,Organic Black Beans
+566,7/23/2024,2.49,Pepper Jack Cheese Sticks
+567,06-03-2024,59.99,Electric Ice Cream Maker
+568,8/28/2024,2.99,Crispy Kale Chips
+569,3/30/2025,139.99,Kids' Trampoline
+570,12-04-2024,4.99,Cinnamon Ice Cream
+571,3/13/2025,2.49,Sea Salt Tortilla Chips
+572,08-05-2024,8.49,Honey Garlic Chicken
+573,12-07-2024,7.99,Pine Nuts
+574,9/18/2024,9.99,Coconut Curry Chicken
+575,08-04-2024,2.49,Italian Breadsticks
+576,04-12-2025,89.99,Electric Meat Grinder
+577,04-04-2025,24.99,Coffee Capsule Dispenser
+578,10/19/2024,3.49,Blue Corn Tortilla Chips
+579,09-10-2024,3.49,Black Bean Soup
+580,9/19/2024,24.99,Silicone Baking Mat Set
+581,04-03-2025,4.49,Granola Cereal
+582,2/21/2025,29.99,Children's Science Experiment Lab Kit
+583,11-12-2024,54.99,Classic Black Trousers
+584,12/30/2024,2.99,Aged White Cheddar Popcorn
+585,10/24/2024,49.99,Canvas High-Top Sneakers
+586,09-06-2024,24.99,Smartphone Projector Kit
+587,7/17/2024,2.99,Chocolate Mint Thins
+588,12/23/2024,2.29,Energy Protein Bars
+589,04-11-2025,19.99,Handcrafted Wooden Coasters
+590,7/23/2024,2.29,Dill Pickle Chips
+591,09-02-2024,3.49,Apple Cinnamon Instant Oatmeal
+592,04-05-2025,3.79,Pumpkin Spice Creamer
+593,3/25/2025,12.99,Plant Watering Spikes
+594,9/28/2024,89,Pressure Cooker
+595,9/28/2024,109.99,Backpacking Tent
+596,08-09-2024,3.99,Caramelized Onion Dip
+597,11-07-2024,15.99,Gardening Gloves
+598,8/20/2024,8.49,Beef Taco Skillet
+599,4/22/2025,29.99,Fleece Lined Leggings
+600,12-05-2024,4.99,Fruit & Nut Trail Mix
+601,5/25/2025,89.99,Smart Wi-Fi Camera
+602,7/18/2024,3.79,Organic Tomato Soup
+603,11/17/2024,24.99,Electric Heat Pad
+604,05-11-2025,4.29,Natural Peanut Butter
+605,01-06-2025,349.99,Foldable Electric Scooter
+606,1/19/2025,19.99,Gaming Mousepad
+607,11-11-2024,29.99,Kids' Science Experiment Kit
+608,03-06-2025,4.19,Organic Coconut Sugar
+609,5/17/2025,22.99,Silicone Wine Glasses
+610,12-05-2024,29.99,Electric Stool Heater
+611,7/23/2024,22.99,DIY Candle Making Kit
+612,02-03-2025,24.99,Woven Storage Baskets
+613,10/27/2024,8.49,Honey Garlic Chicken
+614,07-10-2024,24.99,Electric Heat Pad
+615,05-11-2025,12.99,Pet Grooming Glove
+616,10-01-2024,2.49,Organic Whole Grain Oats
+617,9/17/2024,15.99,Travel Document Organizer
+618,11-05-2024,6.49,Vegetable Korma
+619,2/20/2025,5.99,Gluten-Free Pancake Mix
+620,05-01-2025,24.99,Bluetooth Shower Speaker
+621,10/13/2024,89.99,Coffee Maker
+622,8/30/2024,1.99,Vanilla Bean Greek Yogurt
+623,07-05-2024,1.99,Caramel Apple Taffy
+624,1/15/2025,29.99,Children's Science Experiment Lab Kit
+625,9/14/2024,22.99,Elderberry Syrup Kit
+626,03-12-2025,7.99,Classic Beef Chili
+627,06-11-2024,1.29,Sliced Cucumbers
+628,04-01-2025,6.99,Smoked Paprika Chicken Thighs
+629,04-01-2025,3.99,Red Lentil Pasta
+630,12/21/2024,49.99,Compact Folding Table
+631,08-05-2024,3.99,Sweet Potato Fries
+632,12/27/2024,2.99,Smoked Paprika
+633,08-04-2024,15.99,Travel Shoe Bags Set
+634,5/15/2025,19.99,Nature Explorer Lens Kit
+635,2/26/2025,29.99,Stainless Steel Mixing Bowls
+636,6/25/2024,6.49,Almond Flour Biscuits
+637,08-03-2024,14.99,Chicken Parmesan Dinner Kit
+638,12/17/2024,5.49,Teriyaki Beef Jerky
+639,10/19/2024,129.99,Wooden Children's Play Kitchen
+640,6/14/2024,4.99,Kale Salad with Lemon Dressing
+641,4/21/2025,29.99,Pizza Stone
+642,7/24/2024,199.99,Digital Wireless Camera
+643,7/19/2024,19.99,Oven Mitts with Pocket
+644,2/15/2025,5.49,Buffalo Style Cauliflower Bites
+645,12/24/2024,27.99,Cookbook
+646,1/23/2025,99.99,Infrared Space Heater
+647,09-01-2024,29.99,Compressible Packing Cubes
+648,5/18/2025,34.99,Electrolyte Water Bottle
+649,4/21/2025,29.99,Portable Solar Charger
+650,06-07-2024,6.99,Berries Medley
+651,3/17/2025,22.99,Foam Building Blocks for Kids
+652,05-10-2025,49.99,Car Vacuum
+653,07-03-2024,3.79,Chocolate Coconut Granola
+654,09-07-2024,69.99,Memory Foam Mattress Pad
+655,9/23/2024,19.99,Children's Educational Puzzle
+656,10-11-2024,7.99,Honey mustard chicken tenders
+657,8/28/2024,8.99,Honey Mustard Chicken Breasts
+658,6/30/2024,5.49,Beef Tacos
+659,2/17/2025,19.99,Wireless Induction Charger
+660,12/13/2024,54.99,Classic Black Trousers
+661,4/28/2025,24.99,Magnetic Spice Jars
+662,08-06-2024,29.99,Safety First Aid Kit
+663,07-11-2024,4.79,Fresh Basil Pesto
+664,3/19/2025,9.99,Lemon Dill Chicken Skewers
+665,5/21/2025,5.99,Almond Flour
+666,8/30/2024,14.99,Bamboo Utensil Holder
+667,9/24/2024,4.99,Lemon Basil Pasta Sauce
+668,9/22/2024,3.29,Vegetable Stir Fry Mix
+669,05-11-2025,39.99,Ceramic Planter Set
+670,10-01-2024,29.99,Travel Pillow with Memory Foam
+671,08-04-2024,3.99,Italian Herb Balsamic Marinade
+672,01-12-2025,89.99,Portable Pet Stroller
+673,12/26/2024,15.99,Gardening Gloves
+674,4/27/2025,4.29,Natural Peanut Butter
+675,12/26/2024,2.99,Herb Seasoned Croutons
+676,9/14/2024,39.99,Waffle Maker
+677,7/17/2024,2.59,Peach Slices in Syrup
+678,6/23/2024,39.99,Wireless Game Controller
+679,9/16/2024,45,Wall Art
+680,7/19/2024,19.99,Graphic Tee
+681,02-07-2025,15.99,Dog Collar
+682,6/29/2024,1.89,Pasta (Linguine)
+683,3/29/2025,5.99,Kale Caesar Salad Kit
+684,2/19/2025,8.99,Garlic Herb Grilled Chicken
+685,11/17/2024,18.99,Portable Dog Water Bottle
+686,10-11-2024,199.99,Compact Refrigerator
+687,12/19/2024,1.99,Coconut Cashew Yogurt
+688,2/15/2025,3.99,Sliced Provolone Cheese
+689,3/16/2025,49.99,Camera Tripod
+690,03-11-2025,39.99,Ultraviolet Phone Sanitizer
+691,12/29/2024,3.19,Sriracha Sauce
+692,06-04-2024,3.19,Californian Raisins
+693,8/20/2024,4.99,Chocolate Avocado Pudding
+694,02-01-2025,5.99,Creamy Spinach Dip
+695,03-03-2025,1.89,Maple Almond Yogurt
+696,11-03-2024,49.99,Self-Massaging Pillow
+697,12/13/2024,3.29,Apple Juice
+698,04-08-2025,99.99,Stylish Combat Boots
+699,7/18/2024,3.49,Maple Cinnamon Granola Bars
+700,09-10-2024,2.89,Cinnamon Sugar Popcorn
+701,7/22/2024,7.99,Cauliflower Crust Pizza
+702,1/31/2025,5.99,Stuffed Bell Peppers
+703,06-07-2024,15.99,Sunglasses Case
+704,3/13/2025,3.79,Habanero Hot Sauce
+705,09-01-2024,1.29,Sliced Cucumbers
+706,9/28/2024,139.99,Kids' Trampoline
+707,4/22/2025,29.99,LED Under Cabinet Lighting
+708,9/15/2024,4.49,Apple Cinnamon Granola
+709,10/27/2024,24.99,Inspirational Wall Art
+710,07-01-2024,39.99,Multi-Tool
+711,04-09-2025,4.29,Spinach Feta Wraps
+712,05-01-2025,9.99,Colorful Post-It Notes Set
+713,7/14/2024,22.99,Puzzle Mat
+714,03-07-2025,12.99,Multi-Function Smartphone Holder
+715,01-06-2025,19.99,LED Strip Lights
+716,12/17/2024,149.99,Portable Leaf Blower
+717,4/26/2025,6.99,Chia Seeds
+718,01-06-2025,2.99,Tortilla Chips
+719,12-06-2024,2.69,Balsamic Vinaigrette
+720,02-09-2025,4.49,Organic Black Bean Burger
+721,7/16/2024,12.99,Non-Slip Yoga Socks
+722,10-06-2024,2.49,Sea Salt Tortilla Chips
+723,9/14/2024,3.29,Low-Fat Yogurt
+724,02-07-2025,39.99,Noise Reduction Headphones
+725,03-02-2025,34.99,Vegan Protein Powder
+726,08-06-2024,14.99,Coloring Books for Adults
+727,7/15/2024,19.99,Bluetooth Tracker
+728,08-11-2024,1.99,Savory Oatmeal Cups
+729,11-05-2024,19.99,Lockable Bicycle Chain
+730,2/21/2025,7.99,Herbed Chicken Breast
+731,09-10-2024,15.99,Dog Collar
+732,12/25/2024,34.99,Reversible Swimming Pool Lounger
+733,4/22/2025,24.99,Cooking Utensil Set
+734,10/15/2024,5.99,Baked Falafel Balls
+735,8/27/2024,89.99,Smart Wi-Fi Camera
+736,07-09-2024,49.99,Backpack
+737,4/23/2025,22.99,Over-the-Door Shoe Organizer
+738,5/20/2025,2.99,Coconut Lime Rice
+739,3/21/2025,5.49,Ground Turkey
+740,9/27/2024,49.99,Luxury Bath Robe
+741,8/13/2024,34.99,Breezy Off-The-Shoulder Top
+742,05-01-2025,3.49,Creamy Avocado Dip
+743,05-03-2025,34.99,Outdoor Camping Lantern
+744,6/24/2024,4.49,Almond Butter Cookies
+745,08-02-2024,2.89,Radish Chips
+746,12-04-2024,3.49,Apple Pie Filling
+747,12/18/2024,34.99,Handmade Soap Making Kit
+748,11-07-2024,3.49,BBQ Lentil Chips
+749,09-05-2024,2.49,Puffed Rice Cake
+750,03-05-2025,19.99,Watering Can with Nozzle
+751,02-04-2025,19.99,Sports Water Bottle with Infuser
+752,02-11-2025,39.99,Summer Tank Dress
+753,7/27/2024,6.99,Dog Waste Bag Dispenser
+754,4/27/2025,129.99,Leather Biker Jacket
+755,10/19/2024,8.99,Chili Lime Shrimp
+756,02-07-2025,39.99,Stainless Steel Water Pitcher
+757,04-11-2025,1.79,Chili Beans in Sauce
+758,5/15/2025,5.99,Organic Granola Cereal
+759,8/13/2024,3.79,Habanero Hot Sauce
+760,6/15/2024,34.99,Interactive Robot Toy
+761,04-06-2025,2.99,Basil Lemonade
+762,2/20/2025,34.99,Handheld Garment Steamer
+763,12/26/2024,5.49,Sliced Ham
+764,12/23/2024,89.99,Coffee Maker
+765,08-12-2024,26.99,Pet Travel Bed
+766,9/20/2024,39.99,Smart Thermos
+767,11/21/2024,1.99,Organic Sweet Potatoes
+768,05-08-2025,24.99,Inspirational Wall Art
+769,08-11-2024,3.49,Classic Caesar Dressing
+770,8/20/2024,10.99,Dog Frisbee Toy
+771,4/21/2025,2.49,Sea Salt Tortilla Chips
+772,01-05-2025,58.99,Kids' Art Easel
+773,2/17/2025,49.99,Electric Hot Pot
+774,05-05-2025,3.49,Teriyaki Stir-Fry Sauce
+775,11-05-2024,19.99,Portable Air Pump
+776,2/24/2025,4.5,Beef Chili
+777,5/16/2025,15.99,Green Tea Matcha Powder
+778,05-10-2025,18.99,Portable Dog Water Bottle
+779,11/27/2024,4.99,Pretzel Bites
+780,03-01-2025,24.99,Kids' Craft Supplies Set
+781,6/15/2024,19.99,Kids' Building Blocks
+782,11/22/2024,19.99,Gaming Mousepad
+783,8/20/2024,79.99,Cat Tree with Scratching Posts
+784,11-06-2024,5.99,Buffalo Chicken Dip
+785,06-06-2024,6.49,Vegetable Pizza Rolls
+786,3/15/2025,109.99,Memory Foam Mattress Topper
+787,3/23/2025,39.99,Spice Rack
+788,5/31/2025,1.29,Canned Black Beans
+789,6/21/2024,3.99,Maple Pecan Oatmeal Cookies
+790,5/18/2025,34.99,LED Christmas Tree Lights
+791,10/19/2024,4.99,Spicy Snack Mix
+792,3/29/2025,1.49,Fresh Cilantro
+793,4/25/2025,4.99,Herbal Tea Variety Pack
+794,04-04-2025,3.29,Mayonnaise
+795,11/26/2024,1.39,Almond Joy Munch Bars
+796,5/29/2025,44.99,Cat Scratching Post with Toys
+797,10-04-2024,19.99,Digital Food Thermometer
+798,8/14/2024,3.79,Habanero Hot Sauce
+799,07-07-2024,16.99,Animal Paw Print Soap Dispenser
+800,01-09-2025,39.99,Chiffon Blouse
+801,11/26/2024,24.99,Bluetooth Car Adapter
+802,04-11-2025,34.99,Decorative Wall Tapestry
+803,9/17/2024,89.99,Deep Tissue Massage Gun
+804,02-01-2025,2.99,Basil Lemonade
+805,10/15/2024,4.99,Ricotta Cheese
+806,3/31/2025,3.69,Cranberry Juice
+807,10-11-2024,29.99,Yoga Blocks
+808,2/17/2025,25.99,Glass Water Bottle
+809,3/30/2025,9.99,Grass Fed Beef Patties
+810,7/19/2024,4.99,Cinnamon Sugar Donuts
+811,4/16/2025,299.99,Compact Dishwasher
+812,02-03-2025,9.99,Grass Fed Beef Patties
+813,5/13/2025,89.99,Portable Charcoal Grill
+814,6/19/2024,59.99,Pasta Maker Machine
+815,12-04-2024,17.99,Rechargeable Battery Organizer
+816,06-07-2024,3.99,Chocolate Chip Energy Balls
+817,11-06-2024,5.99,Cinnamon Spiced Almonds
+818,11-08-2024,79.99,Portable Massage Gun
+819,04-04-2025,3.99,Sweet Potato Fries
+820,5/16/2025,3.99,Vegetable Fried Rice Mix
+821,3/24/2025,2.49,French Bread
+822,2/23/2025,59.99,Electric Ice Cream Maker
+823,09-06-2024,39.99,Deluxe First Aid Kit
+824,10/21/2024,39.99,Adjustable Pedicure Footrest
+825,5/16/2025,54.99,Utility Cargo Pants
+826,12/21/2024,29.99,Bike Repair Tool Kit
+827,09-02-2024,2.79,Sweet and Sour Sauce
+828,02-09-2025,0.99,Ramen Noodles
+829,7/30/2024,19.99,Handcrafted Wooden Coasters
+830,5/13/2025,29.99,Under Desk Footrest
+831,8/25/2024,3.99,Dark Chocolate Covered Pretzels
+832,07-04-2024,4.29,Organic Cereal Bars
+833,6/15/2024,24.99,Classic Baseball Cap
+834,4/27/2025,3.29,Honey Roasted Chickpeas
+835,12/17/2024,29.99,Smartphone Tripod with Bluetooth Remote
+836,12/15/2024,99.99,Puffer Winter Coat
+837,2/18/2025,2.99,Classic Minestrone Soup
+838,02-07-2025,44.99,Linen Trousers
+839,01-09-2025,7.99,Pine Nuts
+840,05-10-2025,5.99,Frozen Mixed Berries
+841,2/25/2025,5.49,Ground Turkey
+842,09-10-2024,179.99,Ceramic Cookware Set
+843,08-07-2024,69.99,Chic Ankle Strap Heels
+844,8/30/2024,19.99,Reusable Silicone Food Storage Bags
+845,1/30/2025,4.29,Chickpea Salad Deluxe
+846,05-08-2025,3.29,Low-Fat Yogurt
+847,4/18/2025,59.99,Pet Activity Tracker
+848,4/14/2025,14.99,Home Delivery Food Journal
+849,12-12-2024,3.49,Coconut Chia Pudding
+850,08-07-2024,3.29,Italian Marinara Sauce
+851,08-06-2024,29.99,Electric Can Opener
+852,10-02-2024,44.99,Coffee Making Kit
+853,07-09-2024,44.99,Linen Trousers
+854,12-01-2024,45.99,Mini Cordless Vacuum Cleaner
+855,07-05-2024,7.49,Quinoa & Black Bean Salad
+856,3/25/2025,19.99,Dog Walking Waist Pack
+857,2/25/2025,29.99,Customizable Name Puzzle
+858,04-05-2025,3.29,Traditional Hummus
+859,07-02-2024,29.99,Halloween Decoration Set
+860,6/30/2024,19.99,Classic White T-Shirt
+861,08-10-2024,12.99,Protein Bar Variety Pack
+862,03-01-2025,4.99,Fruit & Nut Trail Mix
+863,06-06-2024,2.49,French Bread
+864,10/26/2024,3.29,Rainbow Veggie Chips
+865,02-03-2025,1.99,Organic Honeycrisp Apples
+866,11/26/2024,5.99,Peach Mango Smoothie Mix
+867,01-03-2025,6.29,Dark Chocolate Tart
+868,4/26/2025,5.99,Italian Sausage Links
+869,11-10-2024,24.99,Wooden Blocks
+870,11/30/2024,3.99,Garlic Parmesan Roasted Potatoes
+871,7/24/2024,3.29,Lemon Pepper Seasoning
+872,08-09-2024,249.99,Samsung Galaxy Smartwatch
+873,4/30/2025,4.99,Lemon Sorbet
+874,08-03-2024,34.99,Bamboo Memory Foam Pillow
+875,5/22/2025,4.49,Peanut Butter Banana Smoothie Mix
+876,3/24/2025,29.99,Compost Bin
+877,03-09-2025,24.99,Adjustable Dog Harness
+878,7/25/2024,12.99,Multi-Function Smartphone Holder
+879,01-06-2025,3.49,Maple Chipotle Glaze
+880,09-06-2024,2.99,Sunflower Seeds
+881,7/19/2024,15.99,Pet Leash
+882,12/17/2024,2.49,Savory Oats
+883,11/19/2024,3.99,Pecan Pie Filling
+884,12/19/2024,24.99,Fashionable Scarves Set
+885,2/13/2025,19.99,Inflatable Party Cooler
+886,10-08-2024,4.99,Pistachio Ice Cream
+887,12-12-2024,5.49,Chickpea Salad
+888,09-08-2024,34.99,LED Christmas Tree Lights
+889,08-03-2024,5.49,Organic Coconut Flour
+890,10/19/2024,3.99,Coconut Curry Lentil Soup
+891,5/26/2025,29.99,Yoga Blocks
+892,12/24/2024,4.99,Gluten-Free Brownies
+893,4/21/2025,29.99,Travel Pillow with Memory Foam
+894,4/18/2025,3.29,Almond Milk
+895,10/25/2024,59.99,Portable Hammock Swing
+896,03-03-2025,49.99,Smart Fitness Scale
+897,07-09-2024,3.29,Canned Sardines
+898,04-05-2025,24.99,Coffee Capsule Dispenser
+899,11/25/2024,22.99,Recipe Book Stand
+900,01-02-2025,2.29,Caramelized Onion Dip Mix
+901,11-05-2024,89.99,Tennis Racket
+902,3/25/2025,18.99,Foldable Yoga Mat Carry Bag
+903,10-10-2024,4.99,Kale Salad Kit
+904,06-10-2024,59.99,Foot Massager Machine
+905,11-12-2024,69.99,Chic Ankle Strap Heels
+906,6/28/2024,2.79,Chocolate Almond Milk
+907,1/17/2025,19.99,Key Finder
+908,1/14/2025,59.99,Pasta Maker Machine
+909,06-11-2024,24.99,Photo Album
+910,9/28/2024,4.49,Banana Nut Muffins
+911,2/21/2025,29.99,Sustainable Wooden Toys
+912,12-03-2024,2.99,Banana Nut Oatmeal Cups
+913,02-03-2025,79.99,Air Fryer
+914,12-09-2024,8.49,Avocado Oil
+915,05-10-2025,4.29,Cranberry Almond Cookies
+916,02-07-2025,49.99,Kids' Crafting Station
+917,9/22/2024,22,Bamboo Cutting Board
+918,07-10-2024,7.99,Honey Sriracha Chicken Bites
+919,6/24/2024,19.99,Gaming Mousepad
+920,03-11-2025,19.99,Face Mask Set
+921,05-11-2025,5.99,Organic Quinoa Salad
+922,03-11-2025,2.49,Hot Dog Buns
+923,12/22/2024,18.99,Pet Water Bottle
+924,11/26/2024,14.99,Portable Phone Mug Holder
+925,1/14/2025,3.29,Jalapeño Cornbread
+926,8/24/2024,39.99,High-Speed Hand Blender
+927,11/27/2024,249.99,Samsung Galaxy Smartwatch
+928,12/16/2024,4.99,Thai Peanut Noodles
+929,5/21/2025,24.99,Paint By Numbers Kit
+930,3/22/2025,22.99,DIY Lip Balm Kit
+931,5/25/2025,15.99,Sporty Cap
+932,9/23/2024,59.99,Pet Activity Tracker
+933,06-07-2024,2.99,Crispy Chickpeas
+934,9/24/2024,39.99,Lightweight Travel Backpack
+935,12/21/2024,2.49,Fire Roasted Salsa
+936,12/20/2024,3.99,Italian Herb Balsamic Marinade
+937,8/19/2024,15.99,Travel Shoe Bags Set
+938,07-05-2024,3.49,Maple Chipotle Glaze
+939,3/23/2025,3.79,Wild Rice Pilaf
+940,9/14/2024,15.99,Silicone Baking Molds
+941,08-12-2024,3.69,Crispy Potato Tots
+942,03-11-2025,39.99,Adjustable Pet Feeder
+943,06-11-2024,89.99,Instant Pot
+944,1/28/2025,2.99,Chocolate Coconut Protein Balls
+945,1/21/2025,12.99,Car Trash Can
+946,2/15/2025,19.99,Measuring Cups Set
+947,07-06-2024,3.29,Traditional Hummus
+948,09-02-2024,39.99,Coffee Grinder
+949,8/23/2024,39.99,Pet Travel Carrier
+950,3/25/2025,49.99,Electric Butter Churn
+951,04-04-2025,28.99,Window Bird Feeder with Suction Cups
+952,01-06-2025,39.99,Multifunctional Baby Bottle Warmer
+953,3/14/2025,29.99,LED Desk Lamp with USB Charging Port
+954,7/28/2024,24.99,Interchangeable Watch Bands
+955,6/20/2024,3.69,Indian Curry Sauce
+956,10/30/2024,19.99,Salt and Pepper Grinder Set
+957,02-04-2025,39.99,Pet Water Fountain with Filtration
+958,01-05-2025,24.99,Travel Mug with Leak-Proof Lid
+959,02-04-2025,34.99,Smart Light Bulbs
+960,07-08-2024,2.49,Fire Roasted Salsa
+961,10-03-2024,4.49,Sliced Cheese
+962,10-10-2024,3.49,Maple Bacon Popcorn
+963,1/25/2025,4.99,Vanilla Ice Cream
+964,03-01-2025,49.99,Adjustable Window Blind
+965,01-03-2025,49.99,Garden Hose Reel
+966,1/19/2025,99.99,Juice Extractor
+967,10/17/2024,39.99,Hair Dryer
+968,04-05-2025,3.99,Peanut Butter Filled Pretzels
+969,8/24/2024,8.99,Garlic Butter Shrimp
+970,7/26/2024,8.49,Honey Garlic Shrimp
+971,7/23/2024,5.99,Buffalo Chicken Dip
+972,6/18/2024,39.99,Floral Summer Dress
+973,01-05-2025,4.49,Chocolate Hazelnut Granola
+974,4/26/2025,49.99,Luxury Bathrobe
+975,2/13/2025,2.49,Chili Garlic Sauce
+976,4/29/2025,9.99,Chicken Breasts
+977,3/17/2025,2.29,Chocolate Peanut Butter Cups
+978,3/17/2025,5.49,Raspberry Tart
+979,09-08-2024,3.99,Honey Mustard Pretzel Bites
+980,2/22/2025,22.99,Coconut Bowls Set
+981,6/22/2024,22.99,High-Low Hem Tee
+982,8/26/2024,3.19,Sriracha Sauce
+983,09-07-2024,39.99,Pet Waterer with Filtration
+984,05-03-2025,3.99,Nut Butter Cups
+985,01-01-2025,4.99,Almond Flour Tortillas
+986,5/18/2025,199.99,Compact Refrigerator
+987,10/24/2024,2.49,Creamy Ranch Dressing
+988,4/15/2025,14.99,Reusable Snack Bags
+989,4/28/2025,3.29,Peanut Butter Pretzel Nuggets
+990,10-09-2024,34.99,High-Quality Yoga Mat
+991,06-07-2024,2.99,Savory Italian Herbs
+992,05-12-2025,5.99,Beef Stew Meat
+993,8/17/2024,10.99,Pet Travel Bowl
+994,5/18/2025,89.99,Reversible Comforter Set
+995,8/15/2024,2.99,Balsamic Salad Dressing
+996,1/16/2025,59.99,Mini Indoor Hydroponic Garden
+997,09-05-2024,24.99,Outdoor String Lights
+998,12/20/2024,3.49,BBQ Lentil Chips
+999,4/30/2025,29.99,Bluetooth Sleep Headphones
+1000,8/31/2024,14.99,Bamboo Toothbrush Holder
